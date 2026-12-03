@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self'; img-src 'self' data:">
+<title>SPK Bengkel Motor - LP Grafik</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav id="menu" aria-label="Halaman">
+  <div class="brand"> SPK TOKO di PALANGKARAYA </div>
+  <button data-go="1" class="on"><b>1</b><span>Input data</span></button>
+  <button data-go="2" disabled><b>2</b><span>Model dari NIM</span></button>
+  <button data-go="3" disabled><b>3</b><span>Cara pengerjaan</span></button>
+  <button data-go="4" disabled><b>4</b><span>Grafik</span></button>
+  <button data-go="5" disabled><b>5</b><span>Titik pojok</span></button>
+  <button data-go="6" disabled><b>6</b><span>Rekomendasi</span></button>
+</nav>
+<main>
+  <section class="page" id="p1">
+    <h2>Hitung Keputusan Toko</h2>
+    <div class="card">
+      <h3>Data mahasiswa</h3>
+      <label>Nama<input id="nama" value="Diffa Aurellia Azzarine" maxlength="50"></label>
+      <label>NIM (10 digit)<input id="nim" value="24.54.029632" maxlength="14" inputmode="numeric"></label>
+      <p id="error" role="alert"></p>
+      <button class="go" id="hitung">Hitung keputusan</button>
+    </div>
+    <div class="card">
+      <h3>Studi kasus: bengkel motor</h3>
+      <p>x1 = jumlah ban, x2 = jumlah oli, Z = laba (ribu rupiah).<br>
+      K1 = batas jam kerja mekanik, K2 = batas modal bahan.</p>
+    </div>
+  </section>
+  <section class="page" id="p2" hidden></section>
+  <section class="page" id="p3" hidden></section>
+  <section class="page" id="p4" hidden></section>
+  <section class="page" id="p5" hidden></section>
+  <section class="page" id="p6" hidden></section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+:root{--bg:#ffe1ef;--ink:#3b0a2a;--pink:#ff2e93;--pink2:#c4006f;--soft:#ffc2de;--violet:#7c3aed;--gold:#ffb703}
+*{box-sizing:border-box}
+body{margin:0;display:flex;min-height:100vh;background:var(--bg);color:var(--ink);font:16px/1.6 "Trebuchet MS","Segoe UI",sans-serif}
+#menu{width:210px;flex:none;background:var(--ink);padding:1rem .8rem;display:flex;flex-direction:column;gap:.6rem;position:sticky;top:0;height:100vh}
+.brand{color:var(--soft);font-weight:900;font-size:1.15rem;line-height:1.2;margin:.2rem .3rem 1rem}
+#menu button{display:flex;align-items:center;gap:.6rem;text-align:left;padding:.6rem .7rem;border:2px solid var(--soft);border-radius:14px;background:transparent;color:var(--soft);font-family:inherit;font-weight:700;font-size:.92rem;cursor:pointer}
+#menu button b{display:grid;place-items:center;flex:none;width:1.7rem;height:1.7rem;border-radius:50%;background:var(--soft);color:var(--ink)}
+#menu button.on{background:var(--pink);border-color:var(--pink);color:var(--ink)}
+#menu button:disabled{opacity:.4;cursor:not-allowed}
+main{flex:1;min-width:0;max-width:920px;margin:0 auto;padding:1.5rem}
+h2{font-size:clamp(1.6rem,4vw,2.4rem);line-height:1.15;margin:.3rem 0 1.1rem;font-weight:900}
+h3{margin:0 0 .5rem;color:var(--pink2);font-size:1.1rem}
+.card{background:#fff;border:3px solid var(--ink);border-radius:18px;padding:1.1rem 1.2rem;margin-bottom:1.2rem;box-shadow:6px 6px 0 var(--pink)}
+.card p{margin:.4rem 0}
+label{display:block;font-weight:700;margin:.6rem 0}
+input{display:block;width:100%;margin-top:.25rem;padding:.65rem .8rem;border:3px solid var(--ink);border-radius:12px;font:inherit;background:#fff;color:var(--ink)}
+.go{margin-top:.6rem;padding:.7rem 1.4rem;border:3px solid var(--ink);border-radius:14px;background:var(--pink);color:var(--ink);font-family:inherit;font-weight:900;font-size:1rem;cursor:pointer;box-shadow:4px 4px 0 var(--ink)}
+.go:disabled{opacity:.4;cursor:not-allowed}
+.go:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--ink)}
+button:focus-visible,input:focus-visible{outline:4px solid var(--gold);outline-offset:2px}
+#error{color:#b00020;font-weight:700;min-height:1.4em}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem;margin:.5rem 0}
+.chip{width:2.7rem;text-align:center;border:2px solid var(--ink);border-radius:10px;background:var(--soft);font-weight:900}
+.chip small{display:block;font-size:.7rem;font-weight:400}
+.chip.hl{background:var(--gold)}
+.box{background:var(--soft);border:2px dashed var(--ink);border-radius:12px;padding:.6rem .9rem;margin:.6rem 0;font-weight:700}
+ol,ul{padding-left:1.2rem}li{margin:.35rem 0}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:.95rem}
+th,td{padding:.5rem .6rem;border-bottom:2px solid var(--soft);text-align:left;vertical-align:top}
+th{background:var(--soft)}
+tr.best td{background:var(--gold);font-weight:700}
+.tag{display:inline-block;padding:.05rem .6rem;border-radius:99px;border:2px solid var(--ink);font-weight:700;font-size:.85rem}
+.tag.ok{background:#b8f5cf}.tag.no{background:#e4d9f0}
+canvas{display:block;width:100%;height:auto;background:#fff;border:3px solid var(--ink);border-radius:18px;box-shadow:6px 6px 0 var(--pink)}
+.legend{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;margin:1rem 0;font-weight:700}
+.sw{display:inline-block;width:1.4rem;height:.5rem;border-radius:4px;margin-right:.4rem;vertical-align:middle}
+.sw.k1{background:var(--pink)}.sw.k2{background:var(--violet)}.sw.fz{background:var(--ink)}.sw.da{background:var(--soft);height:.9rem;border:2px solid var(--pink)}
+.big{font-size:2.4rem;font-weight:900;color:var(--pink2);margin:.2rem 0}
+.nav{display:flex;justify-content:space-between;gap:.6rem;margin-top:.8rem}
+@media (max-width:640px){#menu{width:58px;padding:.7rem .4rem}.brand,#menu button span{display:none}#menu button{justify-content:center;padding:.45rem}main{padding:1rem .8rem}}
